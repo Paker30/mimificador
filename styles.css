@@ -16,7 +16,7 @@
     --radius-pill: 999px;
 }
 
-html, body, #app {
+html, body, main, #app {
     height: 100%;
   }
 
@@ -29,9 +29,9 @@ body {
 }
 
 .wrapper {
-    min-height: 100%;
     max-width: 420px;
     margin: 0 auto;
+    padding: 24px;
 }
 
 .header-title {
@@ -143,4 +143,27 @@ body {
 
 .copy-button:hover {
   background: var(--purple50);
+}
+
+@media (min-width:768px){
+  .wrapper{
+    max-width:520px;
+    padding:40px;
+  }
+
+  .card{
+    padding:32px;
+  }
+
+}
+
+@media (min-width:1024px){
+  body{
+    display:flex;
+    justify-content:center;
+  }
+
+  .wrapper{
+    max-width:560px;
+  }
 }
